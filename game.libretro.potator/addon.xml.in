@@ -24,6 +24,7 @@
 		<assets>
 			<icon>resources/icon.png</icon>
 		</assets>
+		<summary lang="ca_ES">Watara - Supervision (Potator)</summary>
 		<summary lang="cs_CZ">Watara - SuperVision (Potator)</summary>
 		<summary lang="da_DK">Watara - Supervision (Potator)</summary>
 		<summary lang="en_GB">Watara - Supervision (Potator)</summary>
@@ -33,6 +34,7 @@
 		<summary lang="ru_RU">Watara — Supervision (Potator)</summary>
 		<summary lang="sv_SE">Watara - Supervision (Potator)</summary>
 		<summary lang="zh_CN">Watara - Supervision (Potator)</summary>
+		<description lang="ca_ES">Potator és un emulador de Watara SuperVision.[CR][CR]Per utilitzar aquest emulador, cal tenir ROM compatibles amb les extensions .sv i .bin.</description>
 		<description lang="cs_CZ">Potator je emulátor Watara SuperVision.[CR][CR]Chcete-li tento emulátor používat, musíte mít kompatibilní ROM s příponami .sv a .bin.</description>
 		<description lang="da_DK">Potator er en Watara SuperVision-emulator.[CR][CR]For at bruge denne emulator skal du have kompatible ROM&apos;er med .sv- og .bin-udvidelser.</description>
 		<description lang="de_DE">Potator ist ein Watara-SuperVision-Emulator, für den kompatible ROMs mit den Erweiterungen .sv und .bin benötigt werden.</description>
